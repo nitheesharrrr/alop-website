@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="How Alop handles playback information, album artwork, local preferences, and website visits.">
+  <title>Privacy — Alop</title>
+  <link rel="icon" href="assets/alop-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="legal-page">
+  <header class="site-header"><a class="brand" href="index.html"><img src="assets/alop-icon.png" alt=""><span>Alop</span></a><nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="index.html#experience">Experience</a><a href="index.html#features">Features</a><a href="terms.html">Terms</a></nav><a class="nav-download" href="index.html#download">Download <span aria-hidden="true">↗</span></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button></header>
+  <main class="legal-main">
+    <p class="eyebrow">ALOP · PRIVACY</p>
+    <h1>Your listening stays<br><em>on your Mac.</em></h1>
+    <p class="legal-lede">This policy explains the information the Alop macOS app processes and what happens when you visit the Alop website.</p>
+    <p class="effective">Effective November 29, 2026</p>
+    <div class="legal-rule"></div>
+
+    <section><p class="section-index">01 / THE APP</p><h2>Playback data</h2><p>When you enable Spotify following, Alop reads the current playback from the Spotify for Mac app through macOS Automation. This can include the current track’s title, artist, album, Spotify link, playback state, position, duration, and whether Spotify reports an advertisement. Alop processes these details on your Mac to show the artwork and update its controls. Alop does not send your listening history to an Alop server, and does not use Spotify account sign-in or Spotify’s Web API.</p></section>
+    <section><p class="section-index">02 / ARTWORK</p><h2>Artwork requests</h2><p>Alop requests album-cover images from the image URL provided by Spotify, using Spotify’s artwork delivery service. The image is decoded and used in memory for the desktop display. The app uses an ephemeral network session and does not maintain an Alop artwork library. Spotify and its service providers may receive ordinary network request information, such as your IP address, when your Mac requests an image. Their own privacy terms apply to that service.</p></section>
+    <section><p class="section-index">03 / CONTROLS</p><h2>Actions you choose</h2><p>Alop sends a playback command to Spotify only when you press a control such as play or pause, previous, next, or seek. Alop does not choose tracks, edit playlists, or start playback on its own. If you choose to open a track in Spotify, macOS opens the Spotify link using the Spotify app.</p></section>
+    <section><p class="section-index">04 / LOCAL PREFERENCES</p><h2>Settings remain local</h2><p>Alop saves preferences on your Mac, including display selection, artwork appearance, controller visibility, intermission style and colors, Caffeinate duration, menu-bar appearance, and launch behavior. The app does not operate an account system or a remote preference store. macOS may retain application preferences after you move the app to Trash; removing the app does not necessarily erase those local settings.</p></section>
+    <section><p class="section-index">05 / PERMISSIONS</p><h2>You’re in control</h2><p>macOS may ask you to authorize Alop to automate Spotify. You can review or revoke this in System Settings → Privacy & Security → Automation. If you decline, Alop cannot read or control Spotify playback. Alop’s optional Caffeinate feature asks macOS to prevent idle sleep while active. The optional Dock and menu-bar behavior changes system UI visibility only while the feature is enabled.</p></section>
+    <section><p class="section-index">06 / WEBSITE</p><h2>Static pages, no forms</h2><p>The Alop website is a static set of pages and does not ask you to create an account, submit personal information, or provide payment details. The current pages do not include an Alop analytics or advertising tracker. GitHub Pages, the website host, may process standard server and security logs for requests to the site. If you follow an external link, that service receives the request under its own privacy policy.</p></section>
+    <section><p class="section-index">07 / CHANGES</p><h2>Policy updates</h2><p>This policy may be revised if Alop’s features or data handling change. The current version and effective date will be shown on this page. If Alop adds a new data collection practice, the policy should be updated before that feature is released.</p></section>
+    <aside class="legal-callout"><span class="callout-mark">A</span><p><strong>In short</strong><br>Alop reads the current Spotify playback locally, loads the requested cover art, and keeps its settings on your Mac. It has no Alop account service, listening-history server, or analytics system.</p></aside>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><img src="assets/alop-icon.png" alt=""><span>Alop</span></a><span class="footer-owner">© 2026 Nitheesh Ravichandran</span><nav aria-label="Legal and project links"><a href="https://github.com/nitheesharrrr/alop-mac-download">GitHub</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html">Home</a></nav></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
